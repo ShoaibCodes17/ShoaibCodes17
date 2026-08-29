@@ -30,7 +30,7 @@ I enjoy solving real-world problems through data, from exploratory data analysis
 
 ## 🚀 Featured Projects
 
-### <img src="./assets/icon-representing-customer-retention-strategies-352798329.png" alt="retention-icon" width="22" height="22" style="vertical-align:middle;margin-right:8px"/> Retention Intelligence System
+### <img src="./assets/icon-representing-customer-retention-strategies-352798329.png" alt="retention-icon" width="22" height="22" style="vertical-align:middle;margin-right:8px"/> Customer Retention Intelligence System
 
 | Layer | Technology |
 |---|---|
